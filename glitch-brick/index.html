@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-t="titre_j">Glitch Brick: a pixel art brick breaker</title>
+<meta name="description" content="Glitch Brick, a pixel art brick breaker for Android: 550 levels, eleven worlds, bosses and more than 200 skins.">
+<meta name="theme-color" content="#05050f">
+<meta property="og:title" content="Glitch Brick">
+<meta property="og:description" content="A pixel art brick breaker: 550 levels, eleven worlds and a boss at the end of each one.">
+<meta property="og:image" content="https://glitchedstudio.github.io/images/logo.png">
+<link rel="icon" href="../icone.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="haut"><a lang="en" href="../index.html">Glitched Studio</a><button type="button" id="langue" aria-expanded="false" aria-controls="langues"><i class="drap"></i><b>English</b></button></header>
+
+<main>
+<section class="jeu heros voile">
+<video class="fond" data-src="../images/fond_aurore.mp4" poster="../images/fond_aurore.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+<div class="dedans">
+<div class="dit">
+<h1 lang="en" class="titre titre-page" aria-label="Glitch Brick"><span class="a">Glitch</span><span class="b">Brick</span></h1>
+<p><span data-t="gb1">It all starts with a ball and a wall of bricks. Then the wall comes to life.</span></p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.glitchbrick.game"><span data-t="dl">Get it on Google Play</span></a>
+</div>
+<div class="tel"><div class="coque"><div><div class="vitre"><video data-src="../images/partie.mp4" poster="../images/partie.webp" width="432" height="936" muted loop playsinline preload="none" aria-label="Glitch Brick"></video></div></div></div></div>
+</div>
+</section>
+
+<section class="bloc">
+<div class="entete">
+<h2><span data-t="h_m">Eleven worlds, 550 levels</span></h2>
+<p><span data-t="p_m">A boss waits at the end of each world. You only get to see its shadow here: its face shows up in the fight. The last one stays hidden.</span></p>
+</div>
+<ol class="route" id="route" tabindex="0" aria-label="Worlds">
+<li><video data-src="../images/mondes/espace.mp4" poster="../images/mondes/espace.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w0">Space</span></h3><div class="niv"><span data-t="niv" data-n="1-50">Levels 1-50</span></div></li>
+<li><video data-src="../images/mondes/filantes.mp4" poster="../images/mondes/filantes.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w1">Asteroid Belt</span></h3><div class="niv"><span data-t="niv" data-n="51-100">Levels 51-100</span></div></li>
+<li><video data-src="../images/mondes/ocean.mp4" poster="../images/mondes/ocean.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w2">Ocean</span></h3><div class="niv"><span data-t="niv" data-n="101-150">Levels 101-150</span></div></li>
+<li><video data-src="../images/mondes/foret.mp4" poster="../images/mondes/foret.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w3">Firefly Forest</span></h3><div class="niv"><span data-t="niv" data-n="151-200">Levels 151-200</span></div></li>
+<li><video data-src="../images/mondes/neige.mp4" poster="../images/mondes/neige.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w4">Snowy Night</span></h3><div class="niv"><span data-t="niv" data-n="201-250">Levels 201-250</span></div></li>
+<li><video data-src="../images/mondes/aurore.mp4" poster="../images/mondes/aurore.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w5">Northern Lights</span></h3><div class="niv"><span data-t="niv" data-n="251-300">Levels 251-300</span></div></li>
+<li><video data-src="../images/mondes/volcan.mp4" poster="../images/mondes/volcan.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w6">Volcano</span></h3><div class="niv"><span data-t="niv" data-n="301-350">Levels 301-350</span></div></li>
+<li><video data-src="../images/mondes/nebuleuse.mp4" poster="../images/mondes/nebuleuse.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w7">Valley of the Kings</span></h3><div class="niv"><span data-t="niv" data-n="351-400">Levels 351-400</span></div></li>
+<li><video data-src="../images/mondes/matrice.mp4" poster="../images/mondes/matrice.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w8">Matrix</span></h3><div class="niv"><span data-t="niv" data-n="401-450">Levels 401-450</span></div></li>
+<li><video data-src="../images/mondes/cosmos.mp4" poster="../images/mondes/cosmos.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w9">Cosmos</span></h3><div class="niv"><span data-t="niv" data-n="451-500">Levels 451-500</span></div></li>
+<li><video data-src="../images/mondes/glitch.mp4" poster="../images/mondes/glitch.webp" width="540" height="720" muted loop playsinline preload="none" aria-hidden="true"></video><h3><span data-t="w10">Dimensional Sanctuary</span></h3><div class="niv"><span data-t="niv" data-n="501-550">Levels 501-550</span></div></li>
+</ol>
+<div class="briques" id="briques"></div>
+</section>
+
+<section class="bloc fonce">
+<div class="entete">
+<h2><span data-t="h_s">More than 200 skins</span></h2>
+<p><span data-t="p_s">Your ball can be a baby phoenix, a black hole or a capybara. Each skin has its own effects.</span></p>
+<div class="nom" id="nom" aria-live="polite"></div>
+</div>
+<div class="skins" id="skins"></div>
+</section>
+
+<section class="bloc">
+<div class="entete"><h2><span data-t="h_o">Four other ways to play</span></h2></div>
+<div class="modes">
+<div><img src="../images/modes/rafale.webp" width="456" height="456" loading="lazy" alt=""><h3><span data-t="m1">Burst</span></h3><p><span data-t="m1p">Aim, and send all your balls at once.</span></p></div>
+<div><img src="../images/modes/enigmes.webp" width="456" height="456" loading="lazy" alt=""><h3><span data-t="m2">Puzzles</span></h3><p><span data-t="m2p">One shot to break everything. Find the angle.</span></p></div>
+<div><img src="../images/modes/infini.webp" width="456" height="456" loading="lazy" alt=""><h3><span data-t="m3">Endless</span></h3><p><span data-t="m3p">Hold on for as long as you can.</span></p></div>
+<div><img src="../images/modes/bossrush.webp" width="456" height="456" loading="lazy" alt=""><h3><span data-t="m4">Boss Rush</span></h3><p><span data-t="m4p">Every boss in a row, with three lives.</span></p></div>
+</div>
+</section>
+
+<section class="fin voile">
+<video class="fond" data-src="../images/fond_cosmos.mp4" poster="../images/fond_cosmos.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+<h2><span data-t="fin">The wall is waiting</span></h2>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.glitchbrick.game"><span data-t="dl">Get it on Google Play</span></a>
+</section>
+</main>
+
+<footer class="pied">
+<a href="../index.html"><span data-t="tous">All Glitched Studio games</span></a>
+<nav>
+<a lang="en" href="mailto:glitchbrick.contact@gmail.com">glitchbrick.contact@gmail.com</a>
+<a href="https://sites.google.com/view/glitchbrick/accueil"><span data-t="pol">Privacy policy</span></a>
+</nav>
+</footer>
+<script>
+// les skins, dans l'ordre de l'image skins.webp : leurs noms sont dans langues/*.json
+(function(){var bo=document.getElementById('skins'),nom=document.getElementById('nom'),ici=0,bs=[];
+function dit(i){ici=i;var s=window.TXT&&TXT.skins;if(s)ecrit(nom,s[i]);bs.forEach(function(b,j){b.setAttribute('aria-pressed',j===i);if(s)b.setAttribute('aria-label',s[j])})}
+for(var n=0;n<33;n++)(function(i){var b=document.createElement('button');b.type='button';b.innerHTML='<i style="--n:'+i+'"></i>';b.onclick=b.onmouseenter=b.onfocus=function(){dit(i)};bo.appendChild(b);bs.push(b)})(n);
+dit(0);document.addEventListener('langue',function(){dit(ici)});
+// les mondes : une brique par monde
+var ro=document.getElementById('route'),br=document.getElementById('briques'),li=ro.children,TONS=['#ff3b3b','#ff9100','#ffe600','#39ff88','#00e5ff','#3d7bff','#a855ff','#ff2bd6'],bt=[];
+for(var i=0;i<li.length;i++)(function(i){var b=document.createElement('button');b.type='button';b.style.setProperty('--c',TONS[i%8]);b.innerHTML='<i></i>';b.setAttribute('aria-label',(i*50+1)+'-'+(i*50+50));b.onclick=function(){ro.scrollTo({left:li[i].offsetLeft-li[0].offsetLeft,behavior:'smooth'})};br.appendChild(b);bt.push(b)})(i);
+function ou(){var a=ro.getBoundingClientRect();for(var i=0;i<li.length;i++){var r=li[i].getBoundingClientRect(),m=(r.left+r.right)/2;bt[i].setAttribute('aria-current',m>a.left&&m<a.right)}}
+ro.addEventListener('scroll',ou,{passive:true});addEventListener('resize',ou);ou();
+// à la souris : on attrape la route et on la fait glisser
+var x0=null,s0;ro.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;x0=e.clientX;s0=ro.scrollLeft;ro.style.scrollSnapType='none'});
+addEventListener('pointermove',function(e){if(x0!==null)ro.scrollLeft=s0-(e.clientX-x0)});addEventListener('pointerup',function(){if(x0!==null){x0=null;ro.style.scrollSnapType=''}})})();
+</script>
+<script src="../site.js"></script>
+</body>
+</html>
