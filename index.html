@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glitch Brick</title>
+<meta name="description" content="Glitch Brick, a pixel art brick breaker for Android by Glitched Studio.">
+<link rel="icon" href="icone.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#05050f;color:#e6e8f5;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+/* petites étoiles carrées, comme dans le monde Espace du jeu */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:
+ linear-gradient(#6a7bd6,#6a7bd6),linear-gradient(#e6e8f5,#e6e8f5),linear-gradient(#b08d57,#b08d57),linear-gradient(#5b6bc0,#5b6bc0),linear-gradient(#8a8ca0,#8a8ca0);
+ background-size:4px 4px;background-repeat:no-repeat;
+ background-position:8% 18%,91% 12%,84% 63%,14% 78%,95% 88%}
+main{max-width:960px;margin:0 auto;padding:32px 20px 24px;text-align:center}
+.logo{width:min(360px,80vw);height:auto;image-rendering:pixelated;display:block;margin:0 auto}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.text{max-width:620px;margin:20px auto 28px}
+.text p{margin:0 0 14px;text-wrap:pretty}
+.lead{font-size:21px;line-height:1.4;font-weight:600;color:#fff}
+.btn{display:inline-block;background:#22e0f5;color:#04121a;font-weight:700;font-size:18px;text-decoration:none;padding:14px 26px;border-bottom:5px solid #0b8fa3}
+.btn:hover{background:#7bf0ff}
+.btn:active{border-bottom-width:2px;transform:translateY(3px)}
+a:focus-visible,button:focus-visible{outline:3px solid #ff4fd8;outline-offset:3px}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:40px 0 32px}
+.shots img{width:100%;height:auto;display:block}
+footer{border-top:2px solid #1d2040;padding-top:18px;font-size:15px;color:#a9aecb}
+footer a{color:#7bf0ff;display:inline-block;padding:6px 10px}
+.lang{background:none;border:0;color:#7bf0ff;font:inherit;text-decoration:underline;cursor:pointer;padding:6px 10px}
+html:not([lang=fr]) .t[lang=fr],html[lang=fr] .t[lang=en]{display:none}
+@media(max-width:640px){.shots{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Glitch Brick</h1>
+<img class="logo" src="logo.png" width="512" height="512" alt="Glitch Brick">
+
+<div class="text t" lang="en">
+<p class="lead">It all starts with a ball and a wall of bricks. Then the wall comes to life.</p>
+<p>Glitch Brick is a pixel art brick breaker with 550 levels across many worlds: space, ocean, snowy forest, volcano, desert, and a city made of code. Every world ends with a boss that fights back in its own way.</p>
+</div>
+<div class="text t" lang="fr">
+<p class="lead">Tout commence avec une balle et un mur de briques. Puis, le mur prend vie.</p>
+<p>Glitch Brick est un casse-briques en pixel art de 550 niveaux répartis sur de nombreux mondes : l'espace, l'océan, une forêt enneigée, un volcan, un désert et une ville faite de code. À la fin de chaque monde, un boss vous attend, avec ses propres attaques.</p>
+</div>
+
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.glitchbrick.game"><span class="t" lang="en">Get it on Google Play</span><span class="t" lang="fr">Disponible sur Google Play</span></a>
+
+<div class="shots t" lang="en">
+<img src="en_4_action.webp" width="540" height="960" alt="A star made of colourful bricks: 550 levels">
+<img src="en_3_mondes.webp" width="540" height="960" alt="Several worlds of the game">
+<img src="en_2_salve.webp" width="540" height="960" alt="Salvo mode: dozens of balls bouncing at once">
+<img src="en_5_skins.webp" width="540" height="960" alt="Ball skins to collect">
+</div>
+<div class="shots t" lang="fr">
+<img src="fr_4_action.webp" width="540" height="960" alt="Une étoile en briques de couleur : 550 niveaux">
+<img src="fr_3_mondes.webp" width="540" height="960" alt="Plusieurs mondes du jeu">
+<img src="fr_2_salve.webp" width="540" height="960" alt="Mode Rafale : des dizaines de balles en même temps">
+<img src="fr_5_skins.webp" width="540" height="960" alt="Skins de balle à collectionner">
+</div>
+
+<footer>
+<div>Glitched Studio</div>
+<a href="mailto:glitchbrick.contact@gmail.com">glitchbrick.contact@gmail.com</a>
+<a href="https://sites.google.com/view/glitchbrick/accueil"><span class="t" lang="en">Privacy policy</span><span class="t" lang="fr">Politique de confidentialité</span></a>
+<button class="lang" type="button" id="sw">Français</button>
+</footer>
+</main>
+<script>
+// français si le navigateur est en français, sinon anglais ; le bouton change à la main
+var h=document.documentElement,b=document.getElementById('sw');
+function set(l){h.lang=l;b.textContent=l==='fr'?'English':'Français';b.lang=l==='fr'?'en':'fr'}
+set((navigator.language||'').toLowerCase().indexOf('fr')===0?'fr':'en');
+b.onclick=function(){set(h.lang==='fr'?'en':'fr')};
+</script>
+</body>
+</html>
